@@ -3343,6 +3343,22 @@
       "recommended_monitored": true
     },
     {
+      "title": "Ten",
+      "year": 2002,
+      "imdb_id": "tt0301978",
+      "tspdt_rank": 209,
+      "score": 2.0,
+      "signals": [
+        "TSPDT 21st-century #209"
+      ],
+      "director": "Kiarostami, Abbas",
+      "country": "France",
+      "runtime": 92,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
       "title": "Fantastic Mr. Fox",
       "year": 2009,
       "imdb_id": "tt0432283",
@@ -13685,22 +13701,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Inheritance",
-      "year": 2020,
-      "imdb_id": "tt7923220",
-      "tspdt_rank": 897,
-      "score": 0.5,
-      "signals": [
-        "TSPDT 21st-century #897"
-      ],
-      "director": "Asili, Ephraim",
-      "country": "USA",
-      "runtime": 100,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "Brick",
       "year": 2005,
       "imdb_id": "tt0393109",
@@ -15244,11 +15244,6 @@
       "tspdt_rank": 106
     },
     {
-      "title": "Ten",
-      "year": 2002,
-      "tspdt_rank": 209
-    },
-    {
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
@@ -15257,6 +15252,11 @@
       "title": "Fahrenheit 9/11",
       "year": 2004,
       "tspdt_rank": 741
+    },
+    {
+      "title": "The Inheritance",
+      "year": 2020,
+      "tspdt_rank": 897
     },
     {
       "title": "Shirley",
