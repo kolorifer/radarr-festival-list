@@ -22,8 +22,8 @@
   },
   "watch_policy": "watched films remain candidates but recommended_monitored=false",
   "universe_count": 951,
-  "resolved_count": 946,
-  "unresolved_count": 5,
+  "resolved_count": 942,
+  "unresolved_count": 9,
   "candidates": [
     {
       "title": "Moonlight",
@@ -3343,22 +3343,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Ten",
-      "year": 2002,
-      "imdb_id": "tt0301978",
-      "tspdt_rank": 209,
-      "score": 2.0,
-      "signals": [
-        "TSPDT 21st-century #209"
-      ],
-      "director": "Kiarostami, Abbas",
-      "country": "France",
-      "runtime": 92,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "Fantastic Mr. Fox",
       "year": 2009,
       "imdb_id": "tt0432283",
@@ -6629,22 +6613,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Carlos",
-      "year": 2010,
-      "imdb_id": "tt1321865",
-      "tspdt_rank": 410,
-      "score": 1.0,
-      "signals": [
-        "TSPDT 21st-century #410"
-      ],
-      "director": "Assayas, Olivier",
-      "country": "France",
-      "runtime": 334,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "Days",
       "year": 2020,
       "imdb_id": "tt11697820",
@@ -7200,22 +7168,6 @@
       "director": "Coogler, Ryan",
       "country": "USA",
       "runtime": 85,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
-      "title": "Oh! Man",
-      "year": 2004,
-      "imdb_id": "tt0431958",
-      "tspdt_rank": 447,
-      "score": 1.0,
-      "signals": [
-        "TSPDT 21st-century #447"
-      ],
-      "director": "Gianikian, Yervant & Angela Ricci Lucchi",
-      "country": "Italy",
-      "runtime": 71,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -8544,22 +8496,6 @@
       "director": "Caouette, Jonathan",
       "country": "USA",
       "runtime": 88,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
-      "title": "Innocence",
-      "year": 2004,
-      "imdb_id": "tt0375233",
-      "tspdt_rank": 534,
-      "score": 0.5,
-      "signals": [
-        "TSPDT 21st-century #534"
-      ],
-      "director": "Hadzihalilovic, Lucile",
-      "country": "France",
-      "runtime": 115,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -15244,9 +15180,29 @@
       "tspdt_rank": 106
     },
     {
+      "title": "Ten",
+      "year": 2002,
+      "tspdt_rank": 209
+    },
+    {
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
+    },
+    {
+      "title": "Carlos",
+      "year": 2010,
+      "tspdt_rank": 410
+    },
+    {
+      "title": "Oh! Man",
+      "year": 2004,
+      "tspdt_rank": 447
+    },
+    {
+      "title": "Innocence",
+      "year": 2004,
+      "tspdt_rank": 534
     },
     {
       "title": "Fahrenheit 9/11",
