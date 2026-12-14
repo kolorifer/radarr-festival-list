@@ -5,7 +5,7 @@
     2023
   ],
   "source": "TSPDT 21st Century Top 1000",
-  "source_mode": "cache",
+  "source_mode": "live",
   "scoring": {
     "TSPDT_1_25": 5,
     "TSPDT_26_50": 4,
@@ -22,8 +22,8 @@
   },
   "watch_policy": "watched films remain candidates but recommended_monitored=false",
   "universe_count": 951,
-  "resolved_count": 942,
-  "unresolved_count": 9,
+  "resolved_count": 943,
+  "unresolved_count": 8,
   "candidates": [
     {
       "title": "Moonlight",
@@ -6229,22 +6229,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Phoenix",
-      "year": 2014,
-      "imdb_id": "tt2764784",
-      "tspdt_rank": 384,
-      "score": 1.0,
-      "signals": [
-        "TSPDT 21st-century #384"
-      ],
-      "director": "Petzold, Christian",
-      "country": "Germany",
-      "runtime": 98,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "Bright Star",
       "year": 2009,
       "imdb_id": "tt0810784",
@@ -6608,6 +6592,22 @@
       "director": "Khan, Farah",
       "country": "India",
       "runtime": 169,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
+      "title": "Carlos",
+      "year": 2010,
+      "imdb_id": "tt1321865",
+      "tspdt_rank": 410,
+      "score": 1.0,
+      "signals": [
+        "TSPDT 21st-century #410"
+      ],
+      "director": "Assayas, Olivier",
+      "country": "France",
+      "runtime": 334,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -7168,6 +7168,22 @@
       "director": "Coogler, Ryan",
       "country": "USA",
       "runtime": 85,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
+      "title": "Oh! Man",
+      "year": 2004,
+      "imdb_id": "tt0431958",
+      "tspdt_rank": 447,
+      "score": 1.0,
+      "signals": [
+        "TSPDT 21st-century #447"
+      ],
+      "director": "Gianikian, Yervant & Angela Ricci Lucchi",
+      "country": "Italy",
+      "runtime": 71,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -15185,19 +15201,14 @@
       "tspdt_rank": 209
     },
     {
+      "title": "Phoenix",
+      "year": 2014,
+      "tspdt_rank": 384
+    },
+    {
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
-    },
-    {
-      "title": "Carlos",
-      "year": 2010,
-      "tspdt_rank": 410
-    },
-    {
-      "title": "Oh! Man",
-      "year": 2004,
-      "tspdt_rank": 447
     },
     {
       "title": "Innocence",
