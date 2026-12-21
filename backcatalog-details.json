@@ -22,8 +22,8 @@
   },
   "watch_policy": "watched films remain candidates but recommended_monitored=false",
   "universe_count": 951,
-  "resolved_count": 943,
-  "unresolved_count": 8,
+  "resolved_count": 947,
+  "unresolved_count": 4,
   "candidates": [
     {
       "title": "Moonlight",
@@ -1887,6 +1887,22 @@
       "recommended_monitored": true
     },
     {
+      "title": "The Son",
+      "year": 2002,
+      "imdb_id": "tt0291172",
+      "tspdt_rank": 106,
+      "score": 2.0,
+      "signals": [
+        "TSPDT 21st-century #106"
+      ],
+      "director": "Dardenne, Jean-Pierre & Luc Dardenne",
+      "country": "Belgium",
+      "runtime": 103,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
       "title": "Trouble Every Day",
       "year": 2001,
       "imdb_id": "tt0204700",
@@ -3343,6 +3359,22 @@
       "recommended_monitored": true
     },
     {
+      "title": "Ten",
+      "year": 2002,
+      "imdb_id": "tt0301978",
+      "tspdt_rank": 209,
+      "score": 2.0,
+      "signals": [
+        "TSPDT 21st-century #209"
+      ],
+      "director": "Kiarostami, Abbas",
+      "country": "France",
+      "runtime": 92,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
       "title": "Fantastic Mr. Fox",
       "year": 2009,
       "imdb_id": "tt0432283",
@@ -4218,6 +4250,23 @@
       "director": "Loach, Ken",
       "country": "UK",
       "runtime": 127,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
+      "title": "Fahrenheit 9/11",
+      "year": 2004,
+      "imdb_id": "tt0361596",
+      "tspdt_rank": 741,
+      "score": 1.5,
+      "signals": [
+        "TSPDT 21st-century #741",
+        "Cannes Palme d'Or"
+      ],
+      "director": "Moore, Michael",
+      "country": "USA",
+      "runtime": 122,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -6224,6 +6273,22 @@
       "director": "Benning, James",
       "country": "USA",
       "runtime": 135,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
+      "title": "Phoenix",
+      "year": 2014,
+      "imdb_id": "tt2764784",
+      "tspdt_rank": 384,
+      "score": 1.0,
+      "signals": [
+        "TSPDT 21st-century #384"
+      ],
+      "director": "Petzold, Christian",
+      "country": "Germany",
+      "runtime": 98,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -8512,6 +8577,22 @@
       "director": "Caouette, Jonathan",
       "country": "USA",
       "runtime": 88,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
+      "title": "Innocence",
+      "year": 2004,
+      "imdb_id": "tt0375233",
+      "tspdt_rank": 534,
+      "score": 0.5,
+      "signals": [
+        "TSPDT 21st-century #534"
+      ],
+      "director": "Hadzihalilovic, Lucile",
+      "country": "France",
+      "runtime": 115,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -12149,22 +12230,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Annette",
-      "year": 2021,
-      "imdb_id": "tt6217926",
-      "tspdt_rank": 790,
-      "score": 0.5,
-      "signals": [
-        "TSPDT 21st-century #790"
-      ],
-      "director": "Carax, Leos",
-      "country": "France",
-      "runtime": 141,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "The Man Who Wasn't There",
       "year": 2001,
       "imdb_id": "tt0243133",
@@ -15191,34 +15256,14 @@
   ],
   "unresolved": [
     {
-      "title": "The Son",
-      "year": 2002,
-      "tspdt_rank": 106
-    },
-    {
-      "title": "Ten",
-      "year": 2002,
-      "tspdt_rank": 209
-    },
-    {
-      "title": "Phoenix",
-      "year": 2014,
-      "tspdt_rank": 384
-    },
-    {
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
     },
     {
-      "title": "Innocence",
-      "year": 2004,
-      "tspdt_rank": 534
-    },
-    {
-      "title": "Fahrenheit 9/11",
-      "year": 2004,
-      "tspdt_rank": 741
+      "title": "Annette",
+      "year": 2021,
+      "tspdt_rank": 790
     },
     {
       "title": "The Inheritance",
