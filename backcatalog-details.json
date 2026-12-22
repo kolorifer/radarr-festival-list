@@ -22,8 +22,8 @@
   },
   "watch_policy": "watched films remain candidates but recommended_monitored=false",
   "universe_count": 951,
-  "resolved_count": 947,
-  "unresolved_count": 4,
+  "resolved_count": 946,
+  "unresolved_count": 5,
   "candidates": [
     {
       "title": "Moonlight",
@@ -9526,22 +9526,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Edge of Tomorrow",
-      "year": 2014,
-      "imdb_id": "tt1631867",
-      "tspdt_rank": 600,
-      "score": 0.5,
-      "signals": [
-        "TSPDT 21st-century #600"
-      ],
-      "director": "Liman, Doug",
-      "country": "USA",
-      "runtime": 113,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "Wolff von Amerongen: Did He Commit Bankruptcy Offences?",
       "year": 2004,
       "imdb_id": "tt0499138",
@@ -15259,6 +15243,12 @@
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
+    },
+    {
+      "title": "Edge of Tomorrow",
+      "year": 2014,
+      "tspdt_rank": 600,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "title": "Annette",
