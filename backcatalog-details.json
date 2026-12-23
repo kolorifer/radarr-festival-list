@@ -3359,22 +3359,6 @@
       "recommended_monitored": true
     },
     {
-      "title": "Ten",
-      "year": 2002,
-      "imdb_id": "tt0301978",
-      "tspdt_rank": 209,
-      "score": 2.0,
-      "signals": [
-        "TSPDT 21st-century #209"
-      ],
-      "director": "Kiarostami, Abbas",
-      "country": "France",
-      "runtime": 92,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
       "title": "Fantastic Mr. Fox",
       "year": 2009,
       "imdb_id": "tt0432283",
@@ -9526,6 +9510,22 @@
       "recommended_monitored": true
     },
     {
+      "title": "Edge of Tomorrow",
+      "year": 2014,
+      "imdb_id": "tt1631867",
+      "tspdt_rank": 600,
+      "score": 0.5,
+      "signals": [
+        "TSPDT 21st-century #600"
+      ],
+      "director": "Liman, Doug",
+      "country": "USA",
+      "runtime": 113,
+      "status": "candidate",
+      "watch_state": "unknown",
+      "recommended_monitored": true
+    },
+    {
       "title": "Wolff von Amerongen: Did He Commit Bankruptcy Offences?",
       "year": 2004,
       "imdb_id": "tt0499138",
@@ -15240,15 +15240,14 @@
   ],
   "unresolved": [
     {
+      "title": "Ten",
+      "year": 2002,
+      "tspdt_rank": 209
+    },
+    {
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
-    },
-    {
-      "title": "Edge of Tomorrow",
-      "year": 2014,
-      "tspdt_rank": 600,
-      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "title": "Annette",
