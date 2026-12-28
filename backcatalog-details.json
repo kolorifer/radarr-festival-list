@@ -22,8 +22,8 @@
   },
   "watch_policy": "watched films remain candidates but recommended_monitored=false",
   "universe_count": 951,
-  "resolved_count": 946,
-  "unresolved_count": 5,
+  "resolved_count": 945,
+  "unresolved_count": 6,
   "candidates": [
     {
       "title": "Moonlight",
@@ -4234,23 +4234,6 @@
       "director": "Loach, Ken",
       "country": "UK",
       "runtime": 127,
-      "status": "candidate",
-      "watch_state": "unknown",
-      "recommended_monitored": true
-    },
-    {
-      "title": "Fahrenheit 9/11",
-      "year": 2004,
-      "imdb_id": "tt0361596",
-      "tspdt_rank": 741,
-      "score": 1.5,
-      "signals": [
-        "TSPDT 21st-century #741",
-        "Cannes Palme d'Or"
-      ],
-      "director": "Moore, Michael",
-      "country": "USA",
-      "runtime": 122,
       "status": "candidate",
       "watch_state": "unknown",
       "recommended_monitored": true
@@ -15248,6 +15231,11 @@
       "title": "La Libertad",
       "year": 2001,
       "tspdt_rank": 401
+    },
+    {
+      "title": "Fahrenheit 9/11",
+      "year": 2004,
+      "tspdt_rank": 741
     },
     {
       "title": "Annette",
